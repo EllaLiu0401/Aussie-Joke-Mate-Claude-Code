@@ -1,0 +1,362 @@
+.joke-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #F8F9FA 0%, #E8F4F8 100%);
+}
+
+.app-header {
+  background: white;
+  padding: 20px 32px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(29, 32, 31, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.app-title {
+  color: #1D201F;
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.username-display {
+  color: #1D201F;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.logout-button {
+  padding: 8px 18px;
+  background: white;
+  color: #1D201F;
+  border: 2px solid #E5E5E5;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.logout-button:hover {
+  border-color: #00CFFF;
+  color: #00CFFF;
+}
+
+.joke-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.joke-card {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 40px rgba(29, 32, 31, 0.08);
+  margin-bottom: 24px;
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.joke-header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.joke-number {
+  color: #00CFFF;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.joke-text {
+  color: #1D201F;
+  font-size: 22px;
+  line-height: 1.6;
+  font-weight: 600;
+  margin-bottom: 32px;
+  padding: 24px;
+  background: linear-gradient(135deg, #FFF9E6 0%, #FFF4D6 100%);
+  border-left: 4px solid #FFBC42;
+  border-radius: 12px;
+}
+
+.explanation-section {
+  margin-bottom: 28px;
+  padding-bottom: 28px;
+  border-bottom: 2px solid #F5F5F5;
+}
+
+.section-title {
+  color: #1D201F;
+  font-size: 16px;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.explanation-text {
+  color: #4A4A4A;
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 0 16px 0;
+}
+
+.detail-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.wordplay-badge {
+  background: linear-gradient(135deg, #E8F9FF 0%, #D6F2FF 100%);
+  color: #0091B8;
+  border: 2px solid #B8E8F8;
+}
+
+.badge-icon {
+  font-size: 16px;
+}
+
+.pun-section {
+  background: #F8FFFE;
+  padding: 14px 16px;
+  border-radius: 10px;
+  color: #2D5F5D;
+  font-size: 14px;
+  line-height: 1.6;
+  margin-top: 12px;
+  border-left: 3px solid #00CFFF;
+}
+
+.pun-section strong {
+  color: #1D201F;
+}
+
+.slang-section,
+.vocabulary-section {
+  margin-bottom: 28px;
+}
+
+.slang-list,
+.vocabulary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.slang-item {
+  background: linear-gradient(135deg, #FFF0F0 0%, #FFE8E8 100%);
+  padding: 14px 18px;
+  border-radius: 10px;
+  border-left: 3px solid #FFA9A3;
+}
+
+.slang-term {
+  display: block;
+  color: #1D201F;
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.slang-meaning {
+  display: block;
+  color: #5A5A5A;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.vocabulary-item {
+  background: linear-gradient(135deg, #FFF9F0 0%, #FFF4E8 100%);
+  padding: 14px 18px;
+  border-radius: 10px;
+  border-left: 3px solid #FFBC42;
+}
+
+.vocabulary-word {
+  color: #1D201F;
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.vocabulary-explanation {
+  color: #5A5A5A;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.action-button {
+  flex: 1;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.favorite-button {
+  background: white;
+  color: #1D201F;
+  border: 2px solid #E5E5E5;
+}
+
+.favorite-button:hover {
+  border-color: #FFA9A3;
+  background: #FFF5F5;
+}
+
+.favorite-button.favorited {
+  background: linear-gradient(135deg, #FFA9A3 0%, #FF9088 100%);
+  color: white;
+  border: 2px solid #FFA9A3;
+  box-shadow: 0 4px 12px rgba(255, 169, 163, 0.3);
+}
+
+.download-button {
+  background: linear-gradient(135deg, #FFBC42 0%, #FFB020 100%);
+  color: white;
+  box-shadow: 0 4px 12px rgba(255, 188, 66, 0.3);
+}
+
+.download-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 188, 66, 0.4);
+}
+
+.navigation-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.nav-button {
+  flex: 1;
+  padding: 14px 24px;
+  background: white;
+  color: #1D201F;
+  border: 2px solid #E5E5E5;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.nav-button:hover {
+  border-color: #00CFFF;
+  background: #F0FBFF;
+}
+
+.nav-button-primary {
+  background: linear-gradient(135deg, #00CFFF 0%, #00B8E6 100%);
+  color: white;
+  border: 2px solid #00CFFF;
+  box-shadow: 0 4px 12px rgba(0, 207, 255, 0.3);
+}
+
+.nav-button-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 207, 255, 0.4);
+  border-color: #00CFFF;
+  background: linear-gradient(135deg, #00CFFF 0%, #00B8E6 100%);
+}
+
+.favorites-info {
+  text-align: center;
+  color: #9B9B9B;
+  font-size: 14px;
+  margin-top: 20px;
+  padding: 12px;
+  background: white;
+  border-radius: 10px;
+  border: 2px dashed #E5E5E5;
+}
+
+@media (max-width: 768px) {
+  .app-header {
+    padding: 16px 20px;
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .app-title {
+    font-size: 20px;
+  }
+
+  .joke-content {
+    padding: 24px 16px;
+  }
+
+  .joke-card {
+    padding: 24px;
+  }
+
+  .joke-text {
+    font-size: 19px;
+    padding: 20px;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .navigation-buttons {
+    flex-direction: column;
+  }
+}
